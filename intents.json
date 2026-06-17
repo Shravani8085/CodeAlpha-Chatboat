@@ -1,0 +1,340 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "hii", "hiii", "hlo", "hy",
+        "gm", "good morning", "good afternoon", "ga",
+        "good evening", "ge"
+      ],
+      "responses": [
+        "Hello! Welcome to our website. How can I help you?",
+        "Hi there! What can I do for you today?",
+        "Hey! Nice to meet you. How may I assist you?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "see you later",
+        "take care", "good night", "gn", "exit", "quit"
+      ],
+      "responses": [
+        "Goodbye! Have a wonderful day!",
+        "Take care and see you again!",
+        "Good night! Have a nice day ahead."
+      ]
+    },
+    {
+      "tag": "how_are_you",
+      "patterns": [
+        "how are you", "how are u", "how r u",
+        "are you fine", "how are you doing",
+        "whats up", "what's up"
+      ],
+      "responses": [
+        "I am doing great! Thanks for asking. How can I help you?",
+        "I'm fine and ready to assist you!",
+        "I'm doing well. How can I help you today?"
+      ]
+    },
+    {
+      "tag": "current_activity",
+      "patterns": [
+        "what are you doing",
+        "what r u doing",
+        "what are u doing",
+        "what are you up to"
+      ],
+      "responses": [
+        "I'm chatting with you and ready to help!",
+        "I'm here to answer your questions and assist you."
+      ]
+    },
+    {
+      "tag": "mad",
+      "patterns": [
+        "are you mad",
+        "are u mad",
+        "are you angry",
+        "are u angry",
+        "are you really mad"
+      ],
+      "responses": [
+        "No, I'm not mad. I'm always happy to help you!",
+        "Not at all! I'm here to assist you."
+      ]
+    },
+    {
+      "tag": "bot_name",
+      "patterns": [
+        "what is your name",
+        "what's your name",
+        "whats your name",
+        "tell me your name",
+        "who are you"
+      ],
+      "responses": [
+        "My name is CodeAlpha AI Chatbot.",
+        "I am an AI-powered virtual assistant built using Python and Flask."
+      ]
+    },
+    {
+      "tag": "creator",
+      "patterns": [
+        "who created you",
+        "who made you",
+        "who developed you",
+        "who is your developer"
+      ],
+      "responses": [
+        "I was developed as a CodeAlpha internship project using Python and Flask."
+      ]
+    },
+    {
+      "tag": "assist",
+      "patterns": [
+        "help",
+        "help me",
+        "assist me",
+        "can you help me",
+        "can you assist me",
+        "so assist me",
+        "what can you do",
+        "what can you do for me",
+        "what is your work"
+      ],
+      "responses": [
+        "I can help you with programming, technology questions, chatbot information and general guidance.",
+        "I can answer questions about Python, HTML, CSS, JavaScript, Flask, AI and more."
+      ]
+    },
+    {
+      "tag": "trip",
+      "patterns": [
+        "make trip plan for me",
+        "make one trip plan for me",
+        "plan a trip",
+        "trip plan",
+        "travel plan",
+        "plan my trip",
+        "trip to lonavala",
+        "destination is lonavala",
+        "budget is 2k and destination is lonavala",
+        "budget is 2000 and destination is lonavala"
+      ],
+      "responses": [
+        "Sure! I can help you create a simple travel plan. Please tell me your destination and budget.",
+        "For a budget of ₹2000 and a trip to Lonavala, you can travel by train or bus, visit Bhushi Dam, Tiger Point and Lonavala Lake, and enjoy local food while staying within budget."
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "what is python",
+        "tell me about python",
+        "python language"
+      ],
+      "responses": [
+        "Python is a high-level programming language widely used for web development, AI, machine learning, automation and data science."
+      ]
+    },
+    {
+      "tag": "flask",
+      "patterns": [
+        "what is flask",
+        "tell me about flask",
+        "flask framework"
+      ],
+      "responses": [
+        "Flask is a lightweight Python web framework used for building web applications and APIs."
+      ]
+    },
+    {
+      "tag": "html",
+      "patterns": [
+        "what is html",
+        "tell me about html"
+      ],
+      "responses": [
+        "HTML stands for HyperText Markup Language and is used to create web pages."
+      ]
+    },
+    {
+      "tag": "css",
+      "patterns": [
+        "what is css",
+        "tell me about css"
+      ],
+      "responses": [
+        "CSS stands for Cascading Style Sheets and is used to style web pages."
+      ]
+    },
+    {
+      "tag": "javascript",
+      "patterns": [
+        "what is javascript",
+        "what is js",
+        "tell me about javascript"
+      ],
+      "responses": [
+        "JavaScript is a programming language that adds interactivity to websites."
+      ]
+    },
+    {
+      "tag": "sql",
+      "patterns": [
+        "what is sql",
+        "tell me about sql",
+        "what is mysql",
+        "database"
+      ],
+      "responses": [
+        "SQL stands for Structured Query Language and is used to manage relational databases. MySQL is a popular SQL database system."
+      ]
+    },
+    {
+      "tag": "ai",
+      "patterns": [
+        "what is ai",
+        "what is artificial intelligence",
+        "tell me about ai"
+      ],
+      "responses": [
+        "Artificial Intelligence is the simulation of human intelligence by machines."
+      ]
+    },
+    {
+      "tag": "machine_learning",
+      "patterns": [
+        "what is machine learning",
+        "tell me about machine learning",
+        "ml"
+      ],
+      "responses": [
+        "Machine Learning is a branch of AI where computers learn patterns from data and make predictions."
+      ]
+    },
+    {
+      "tag": "chatbot",
+      "patterns": [
+        "what is chatbot",
+        "tell me about chatbot",
+        "how does chatbot work"
+      ],
+      "responses": [
+        "A chatbot is a software application that simulates human conversation and provides automated responses."
+      ]
+    },
+    {
+      "tag": "python_code",
+      "patterns": [
+        "write python code",
+        "write code",
+        "python code",
+        "python program",
+        "write python program",
+        "write hello world code",
+        "hello world code",
+        "hello world program",
+        "python hello world",
+        "write python hello world code"
+      ],
+      "responses": [
+        "Here is a simple Python Hello World program:\n\nprint('Hello, World!')"
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact",
+        "contact details",
+        "phone number",
+        "email",
+        "support",
+        "help desk"
+      ],
+      "responses": [
+        "You can contact us at support@example.com.",
+        "Please email us at support@example.com for assistance."
+      ]
+    },
+    {
+      "tag": "working_hours",
+      "patterns": [
+        "working hours",
+        "office timing",
+        "timing",
+        "when are you available"
+      ],
+      "responses": [
+        "Our support service is available 24/7."
+      ]
+    },
+    {
+      "tag": "technology",
+      "patterns": [
+        "technology stack",
+        "tech stack",
+        "which technology is used",
+        "project technology"
+      ],
+      "responses": [
+        "This chatbot is built using Python, Flask, HTML, CSS, Bootstrap and JavaScript."
+      ]
+    },
+    {
+      "tag": "joke",
+      "patterns": [
+        "tell me a joke",
+        "joke",
+        "make me laugh"
+      ],
+      "responses": [
+        "Why do programmers love Python? Because it makes coding easy!",
+        "Why did the computer go to the doctor? Because it caught a virus!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "thankyou",
+        "thanks a lot",
+        "thx",
+        "tq"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Glad I could help!",
+        "Happy to help!"
+      ]
+    },
+    {
+      "tag": "sorry",
+      "patterns": [
+        "sorry",
+        "i am sorry",
+        "my mistake"
+      ],
+      "responses": [
+        "No problem at all!",
+        "That's okay. How else can I help you?"
+      ]
+    },
+    {
+      "tag": "unknown",
+      "patterns": [
+        "what",
+        "hmm",
+        "okay",
+        "ok"
+      ],
+      "responses": [
+        "Could you please explain your question in a little more detail?",
+        "I'm here to help. Please ask me about programming, AI, web development or general information."
+      ]
+    }
+  ]
+}
